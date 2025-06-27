@@ -6,4 +6,4 @@ Vsebina:
 - [Projektne specifikacije](Projektne-specifikacije)
 - [Navodila za namestitev](Navodila-za-namestitev)
 - [Primeri uporabe](Primeri-uporabe)
-- [Dokumentacija funkcionalnosti](Funkcionalnosti)
+- [Dokumentacija funkcionalnosti](Dokumentacija-funkcionalnosti)
