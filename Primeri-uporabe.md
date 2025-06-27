@@ -34,6 +34,82 @@ Na tej strani lahko ureja svoje podatke ob kliku na "Edit Profile" gumb. Vidi la
 
 # Dodajanje novih artiklov v digitalno omaro
 
+## Pregled artiklov v omari
+
+Artikle, ki smo jih že shranili v svojo digitalno omaro, lahko vidimo v menijski izbiri Clothing Items (zelena ikona).
+Ta nas preusmeri na stran "My Closet":
+
+![My Closet](https://github.com/user-attachments/assets/7cacaac2-e7a2-46be-b765-a4d676db65bb)
+
+Na tej strani lahko uporabniki filtrirajo svoja oblačila v omari po kategorijah, barvah, letnih časih, velikosti in po tem, ali se jih želimo znebiti.
+Ob kliku na posamezen arikel se odpre pas na desni strani, s podrobnimi informacijammi o artiklu.
+Ob kliku na rdeč gumb z ikono smetnjaka, levo zgoraj pri artiklu, uporabnik izbriše artikel iz digitalne omare.
+Ob kliku na zelen gumb "Give", desno zgoraj pri artiklu, uporabnik označi izdelek kot eden izmed tistih, ki jih želi podariti drugim uporabnikom (ta bo viden ostalim uporabnikom).
+
+## Dodajanje novih artiklov
+
+Spodaj levo kliknemo temno zeleni gumb s plusom.
+Odpre se obrazec za dodajanje novega artikla v omaro.
+
+![Adding item](https://github.com/user-attachments/assets/e0f41f05-0ff4-40de-9470-af5a629de450)
+
+Kosu oblačila lahko damo ime, označimo kategorijo, določimo podkategorijo, barvo, velikost, letni čas...
+
+![Adding item 2](https://github.com/user-attachments/assets/141533e2-2be8-4262-9995-15b856b903fd)
+
+Poleg tega na koncu dodamo še sliko artikla.
+Po kliku gumba "Upload", bo artikel dodan v našo digitalno omaro in viden na strani "Cloting items".
+
+# Dodajanje novih "outfit-ov" v digitalno omaro
+
+## Pregled "outfit-ov"
+
+Ob izbiri "Outfits" na glavni strani je uporabnik preusmerjen na stran, kjer so prikazani vsi njegovi trenutni shranjeni "outfit-i". Te lahko filtriramo po letnem času in priložnosti.
+
+![Outfits](https://github.com/user-attachments/assets/8dc12910-7897-43de-9e26-1a92e64e5c90)
+
+Ob kliku na posamezno sliko se ob strani prikaže pas s podrobnostmi, najpomembnejša med njimi, kateri kosi sestavljajo "outfit".
+
+![Outfit details](https://github.com/user-attachments/assets/75aaf7f6-c714-4d9e-a0fe-f66f6c53a1c2)
+
+Ob kliku na posamezni kos, se prikažejo podrobnosti kosa:
+
+![Outfit item detail](https://github.com/user-attachments/assets/346ab644-1993-4d1f-b4d5-d9f83d17609c)
+
+## Dodajanje novega "outfit-a"
+
+Na strani "Outfits" je spodaj levo temno zelen gumb
+
+![Outfits](https://github.com/user-attachments/assets/8dc12910-7897-43de-9e26-1a92e64e5c90)
+
+Ob kliku na plus se odpre obrazec za dodajanje novih "outfit-ov"
+
+![Adding outfit 1](https://github.com/user-attachments/assets/49d654b9-2f66-4915-8b20-88ba09486764)
+
+Novemu "outfit-u" lahko določimo ime, letni čas in priložnost.
+
+Za izbiro kosov, ki ga sestavljajo, lahko uporabimo enake filtre, kot so pri filtriranju kosov oblačil v naši omari (kategorija, barva, letni čas, velikost...)
+
+![image](https://github.com/user-attachments/assets/bec66191-b93d-44a3-ad23-ab46f057d864)
+
+Uporabnik klikne na slike kosov, ki želi, da bi sestavljali njegov "outfit".
+Ti se potem kažejo v predogledu spodaj:
+
+![Outfit preview](https://github.com/user-attachments/assets/004ac9cd-296b-4abe-8a43-9fe7a4877c94)
+
+Ob kliku na gumb Add Outfit, se bodo vsi sestavni deli shranili kot ena slika na stran "Outfits". Vse v "Outfits" je vidno tudi drugim uporabnikom, ki lahko "outfit-e" tudi označijo z ognjem, če jim je všeč. Ta interakcija bo razložena v nadaljevanju.
+
+# Raziskovanje omar drugih uporabnikov
+
+
+
+
+
+
+
+
+
+
 
 
 
