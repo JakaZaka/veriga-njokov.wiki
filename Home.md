@@ -1,7 +1,5 @@
-# Closy
 
 Dobrodošli v dokumentacijo projekta **Closy** – digitalni dvojček omar v mestu. Da, tudi **tvoje**. 
-
 
 
 Vsebina:
