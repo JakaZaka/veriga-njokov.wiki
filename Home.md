@@ -4,7 +4,7 @@ Dobrodošli v dokumentacijo projekta **Closy** – digitalni dvojček omar v mes
 
 
 Vsebina:
-- [Projektne specifikacije](Projektne-specifikacije)
-- [Navodila za namestitev](Navodila-za-namestitev)
-- [Primeri uporabe](Primeri-uporabe)
-- [Dokumentacija funkcionalnosti](Dokumentacija-funkcionalnosti)
+## [Projektne specifikacije](Projektne-specifikacije)
+## [Navodila za namestitev](Navodila-za-namestitev)
+## [Primeri uporabe](Primeri-uporabe)
+## [Dokumentacija funkcionalnosti](Dokumentacija-funkcionalnosti)
