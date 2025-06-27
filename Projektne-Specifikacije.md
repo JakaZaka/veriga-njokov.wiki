@@ -1,4 +1,3 @@
-# 1) PROJEKTNE SPECIFIKACIJE
 ## 1.1 Namen projekta
 Projekt Closy je razvit kot digitalna garderobna rešitev, namenjena uporabnikom, ki si želijo imeti boljši pregled nad svojimi oblačili, lažje načrtovati dnevne outfit-e, prejemati pametna priporočila glede izbire oblačil glede na vreme, ter sodelovati v trajnostni izmenjavi oblačil z drugimi uporabniki.
 
