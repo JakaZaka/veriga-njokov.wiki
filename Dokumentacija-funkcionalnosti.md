@@ -65,54 +65,134 @@
 
 **Namen implementacije:** Omogočiti upravljanje podatkovnih entitet iz frontenda.
 
-**Način implementacije:** Implementacija Express.js ruterjev za CRUD operacije z uporabo Mongoose. Uporablja se za pridobivanje, dodajanje, posodabljanje in brisanje oblačil, outfitov in uporabnikov. Uporabnik kliče API preko HTTP zahtevkov iz frontend aplikacije.
+**Način implementacije:** Express.js ruterji za CRUD operacije z Mongoose. Uporabnik kliče API z HTTP zahtevki iz frontend aplikacije.
+
+```javascript
+// desktopAdminRoutes.js
+router.get('/users', async (req, res) => {
+  const users = await User.find({}).select('-password');
+  res.json({ success: true, data: users });
+});
+```
 
 ### 2. Feature: Avtentikacija in seje
 
-**Namen implementacije:** Omogočiti vzdrževanje uporabniških sej in preverjanje prijave.
+**Namen implementacije:** Vzdrževanje uporabniških sej in preverjanje prijave.
 
-**Način implementacije:** Express-session s connect-mongo za shranjevanje sej v bazo. Ob prijavi frontend shrani sejo in backend preveri pristnost pri vsakem klicu.
+**Način implementacije:** express-session s connect-mongo za shranjevanje sej v MongoDB.
+
+```javascript
+// app.js
+app.use(session({
+  secret: 'work hard',
+  resave: true,
+  saveUninitialized: false,
+  store: MongoStore.create({ mongoUrl: process.env.MONGO_URI })
+}));
+```
 
 ### 3. Feature: Upravljanje slik in statičnih datotek
 
-**Namen implementacije:** Strežba slik in statičnih vsebin aplikacije.
+**Namen implementacije:** Strežba slik in statičnih vsebin.
 
-**Način implementacije:** express.static za dostop do slik in drugih virov. Uporabnik preko UI vidi slike iz te poti.
+**Način implementacije:** express.static za dostop do slik.
+
+```javascript
+// app.js
+app.use(express.static(path.join(__dirname, 'public')));
+```
 
 ### 4. Feature: Docker podpora in konfiguracija
 
-**Namen implementacije:** Omogočiti lahek zagon backend aplikacije.
+**Namen implementacije:** Poenostaviti zagon backend aplikacije.
 
-**Način implementacije:** Dockerfile pripravi okolje za node strežnik. Administrator zažene backend preko Docker Compose.
+**Način implementacije:** Dockerfile pripravi okolje. Administrator zažene z Docker Compose.
+
+```dockerfile
+FROM node:18
+WORKDIR /app
+COPY package.json package-lock.json* ./
+RUN npm install
+COPY . .
+CMD ["npm", "run", "dev"]
+```
 
 ## Frontend
 
 ### 1. Feature: Prikaz in filtriranje oblačil ter outfitov
 
-**Namen implementacije:** Omogočiti uporabniku pregled in filtriranje oblačil in outfitov.
+**Namen implementacije:** Prikazati in filtrirati podatke za uporabnika.
 
-**Način implementacije:** React komponente prikazujejo seznam in omogočajo filtriranje preko lokalnega stanja. Uporabnik izbere filtre in vidi posodobljen seznam.
+**Način implementacije:** React komponente z useEffect za pridobivanje podatkov in lokalno filtriranje.
+
+```javascript
+// OutfitList.js
+useEffect(() => {
+  async function fetchOutfits() {
+    const res = await fetch('/api/outfits', { credentials: 'include' });
+    const data = await res.json();
+    setOutfits(data);
+  }
+  fetchOutfits();
+}, []);
+```
 
 ### 2. Feature: Dodajanje in urejanje entitet preko obrazcev
 
-**Namen implementacije:** Omogočiti dodajanje in urejanje podatkov preko UI.
+**Namen implementacije:** Dodajanje in urejanje podatkov preko UI.
 
-**Način implementacije:** Obrazci v React komponentah pošiljajo podatke na backend API z uporabo fetch. Uporabnik vnese podatke in shrani preko gumba.
+**Način implementacije:** Obrazci pošiljajo podatke na backend z fetch.
+
+```javascript
+// AddClothingItem.js
+const handleSubmit = async (e) => {
+  e.preventDefault();
+  await fetch('/api/clothing', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ name, category, color, size, season, imageUrl })
+  });
+};
+```
 
 ### 3. Feature: Upravljanje uporabnikov in administracija
 
-**Namen implementacije:** Omogočiti administratorju upravljanje uporabnikov.
+**Namen implementacije:** Upravljanje uporabnikov v sistemu.
 
-**Način implementacije:** React komponente prikazujejo seznam uporabnikov z možnostjo brisanja ali urejanja. Klic na API za vsako operacijo. Uporabnik klikne gumb za akcijo.
+**Način implementacije:** React komponenta z gumbi za brisanje in urejanje uporabnikov prek API.
+
+```javascript
+// AdminDashboard.js
+<button onClick={async () => { await handleDeleteUser(userToDelete); }}>Delete</button>
+```
 
 ### 4. Feature: Prikaz zemljevida, vremena in priporočil
 
-**Namen implementacije:** Prikazati vremenske podatke in predlagati outfite.
+**Namen implementacije:** Prikaz vremenskih podatkov in priporočil.
 
-**Način implementacije:** React komponenta pokliče API in prikaže podatke. Uporabnik vidi trenutno vreme in priporočila.
+**Način implementacije:** Klic API in prikaz podatkov v UI.
+
+```javascript
+// WeatherTab.js
+async function fetchWeatherAndAdvice() {
+  const weatherRes = await fetch('/api/weather/current?location=Ljubljana');
+  const weatherData = await weatherRes.json();
+  setWeather(weatherData);
+}
+```
 
 ### 5. Feature: Docker podpora za frontend
 
-**Namen implementacije:** Omogočiti lahek zagon frontend aplikacije.
+**Namen implementacije:** Poenostaviti zagon frontenda.
 
-**Način implementacije:** Dockerfile definira okolje za React aplikacijo. Administrator zažene frontend z Docker Compose.
+**Način implementacije:** Dockerfile pripravi okolje. Administrator zažene frontend z Docker Compose.
+
+```dockerfile
+FROM node:18
+WORKDIR /app
+COPY package.json package-lock.json* ./
+RUN npm install
+COPY . ./
+EXPOSE 3000
+CMD ["npm", "start"]
+```
