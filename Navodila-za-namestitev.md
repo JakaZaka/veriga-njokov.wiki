@@ -33,61 +33,61 @@ http://localhost:3000
 
      * Odprite aplikacijo v brskalniku (http://localhost:3000)
 
-* Kliknite "Register"
+     * Kliknite "Register"
 
-*  Vnesite zahtevane podatke: e-mail, username (uporabniško ime), password (geslo), phone number (telefonka številka), contact e-mail (elektronska pošta za kontaktiranje), location (naslov)
+     *  Vnesite zahtevane podatke: e-mail, username (uporabniško ime), password (geslo), phone number (telefonka številka), contact e-mail (elektronska pošta za kontaktiranje), location (naslov)
 
-*  Potrdite registracijo
+     *  Potrdite registracijo
 
 2. Prijava
 
-* Po uspešni registraciji se vrnite na prijavni obrazec klikom na "login"
+     * Po uspešni registraciji se vrnite na prijavni obrazec klikom na "login"
 
-* Vnesite svoje uporabniško ime in geslo
+     * Vnesite svoje uporabniško ime in geslo
 
-* Po uspešni prijavi boste preusmerjeni na glavno stran aplikacije
+     * Po uspešni prijavi boste preusmerjeni na glavno stran aplikacije
 
 3. Po uspešni prijavi uporabnik lahko:
 
-* Dodaja, ureja in briše oblačila v svoji digitalni omari
+     * Dodaja, ureja in briše oblačila v svoji digitalni omari
 
-* Kategorizira oblačila po tipu, barvi in podtipu
+     * Kategorizira oblačila po tipu, barvi in podtipu
 
-* Nalaga fotografije oblačil
+     * Nalaga fotografije oblačil
 
-* Sestavlja outfite iz svojih oblačil in jih shranjuje
+     * Sestavlja outfite iz svojih oblačil in jih shranjuje
 
-* Pregleduje priporočene kose glede na vreme
+     * Pregleduje priporočene kose glede na vreme
 
-* Brska po zemljevidu trgovin z oblačili v Mariboru
+     * Brska po zemljevidu trgovin z oblačili v Mariboru
 
-* Gleda zemljevide omar drugih uporabnikov z označenimi oblačili in outfiti
+     * Gleda zemljevide omar drugih uporabnikov z označenimi oblačili in outfiti
 
-* Označuje oblačila kot »Want to give« za izmenjavo
+     * Označuje oblačila kot »Want to give« za izmenjavo
 
-* Pošilja prošnje za prevzem oblačila
+     * Pošilja prošnje za prevzem oblačila
 
-* Prejema in upravlja prošnje za prevzem njegovih oblačil
+     * Prejema in upravlja prošnje za prevzem njegovih oblačil
 
-* Vidi profile drugih uporabnikov, njihov stil in omaro
+     * Vidi profile drugih uporabnikov, njihov stil in omaro
 
-* Daje reakcije: ogenj za outfite, srček za oblačila
+     * Daje reakcije: ogenj za outfite, srček za oblačila
 
-* Ureja svoj profil in kontaktne podatke
+     * Ureja svoj profil in kontaktne podatke
 
-* Pridobi statistični vpogled v svojo omaro
+     * Pridobi statistični vpogled v svojo omaro
 
-* Gleda statistike izmenjav po mestnih četrtih
+     * Gleda statistike izmenjav po mestnih četrtih
 
-* Vidi najpogostejše tipe outfitov v celotni aplikaciji
+     * Vidi najpogostejše tipe outfitov v celotni aplikaciji
 
 4. Po uspešni prijai administrator lahko:
 
-* Briše uporabnike
-*  
-* Uporabnikom dodeljuje status administratorja
+     * Briše uporabnike
 
-* Dodaja nove trgovine in lokacije trgovin
+     * Uporabnikom dodeljuje status administratorja
+
+     * Dodaja nove trgovine in lokacije trgovin
 
 # Namestitev in uporaba namizne aplikacije (za administratorje)
 
@@ -97,6 +97,6 @@ Odprite projekt v IntelliJ IDEA ali v drugem kotlin IDE. Zaženite datoteko main
 
 2. Uporaba po zagonu
 
-* Uporaba grafičnega vmesnika za dodajanje, brisanje in urejanje podatkov v bazi MongoDB
+     * Uporaba grafičnega vmesnika za dodajanje, brisanje in urejanje podatkov v bazi MongoDB
 
-* Klik na »Scraper« zaženete pridobivanje podatkov iz zunanjih virov (spletne strani trgovin in vremenski napoved)
+     * Klik na »Scraper« zaženete pridobivanje podatkov iz zunanjih virov (spletne strani trgovin in vremenski napoved)
