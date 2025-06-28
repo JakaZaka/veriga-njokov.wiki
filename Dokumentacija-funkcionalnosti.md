@@ -196,3 +196,82 @@ COPY . ./
 EXPOSE 3000
 CMD ["npm", "start"]
 ```
+
+
+# Prevajanje programskih jezikov
+
+## 1. Feature: Leksikalni analizator (Scanner)
+
+**Namen implementacije:** Razčlenjevanje vhodnega besedila v tokene.
+
+**Način implementacije:** DFA za razpoznavo tokenov v Scanner.kt, definicija pravil za komentarje in napake. Uporabnik požene Scanner, ki razbije vhodno datoteko na tokene.
+
+```kotlin
+val scanner = Scanner(file)
+val token = scanner.nextToken()
+println(token.lexem + " " + token.token)
+```
+
+## 2. Feature: Sintaktični analizator (Parser)
+
+**Namen implementacije:** Gradnja AST iz tokenov.
+
+**Način implementacije:** Recursive descent parser v Parser.kt, podpira konstrukte jezika. Ob napaki izpiše sporočilo z lokacijo.
+
+```kotlin
+val parser = Parser(scanner)
+val ast = parser.parse()
+println(ast)
+```
+
+## 3. Feature: Semantični analizator in AST v GeoJSON
+
+**Namen implementacije:** Preverba semantike in izvoz v GeoJSON.
+
+**Način implementacije:** AST razredi s toGeoJSON metodami, preverjanje pravilnosti entitet.
+
+```kotlin
+val city = parser.parse()
+val geojson = city.toGeoJSON()
+println(geojson)
+```
+
+## 4. Feature: Podpora za izraze, zanke, pogoje in funkcije
+
+**Namen implementacije:** Podpora naprednim konstrukcijam v DSL-ju.
+
+**Način implementacije:** Parser podpira izraze, pogojne stavke, zanke in funkcije. Primer uporabe v DSL skripti.
+
+```dsl
+city "TestCity7" {
+  building {
+    for (i = 0 to 3) {
+      box ((i, i), (i+1, i+2));
+    }
+  };
+}
+```
+
+## 5. Feature: Pretvorba v GeoJSON
+
+**Namen implementacije:** Omogočiti prikaz rezultatov na zemljevidu.
+
+**Način implementacije:** AST metode toGeoJSON generirajo GeoJSON.
+
+```kotlin
+val city = parser.parse()
+println(city.toGeoJSON())
+```
+
+## 6. Feature: Testni primeri in robustnost
+
+**Namen implementacije:** Zagotoviti pravilno delovanje prevajalnika.
+
+**Način implementacije:** Testni primeri v testni\_primeri.txt, preverjanje različnih konstrukcij.
+
+```kotlin
+val file = File("testni_primeri.txt")
+val scanner = Scanner(file)
+val parser = Parser(scanner)
+println(parser.parse().toGeoJSON())
+```
