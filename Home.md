@@ -4,7 +4,7 @@ Dobrodošli v dokumentacijo projekta **Closy** – digitalni dvojček omar v mes
 
 Vsebina:
 
-[Projektne specifikacije](Projektne-specifikacije)
+[Projektne specifikacije](https://github.com/JakaZaka/veriga-njokov/wiki#projektne-specifikacije)
 
 [Navodila za namestitev](Navodila-za-namestitev)
 
