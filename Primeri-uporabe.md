@@ -10,7 +10,7 @@
 [4. Raziskovanje omar drugih uporabnikov](https://github.com/JakaZaka/veriga-njokov/wiki/Primeri-uporabe#4-raziskovanje-omar-drugih-uporabnikov)
 
 
-[5. Izmenjava oblačil]()
+[5. Izmenjava oblačil](https://github.com/JakaZaka/veriga-njokov/wiki/Primeri-uporabe#5-izmenjava-obla%C4%8Dil)
 
 
 
