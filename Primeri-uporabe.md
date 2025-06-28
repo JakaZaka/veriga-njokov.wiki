@@ -3,7 +3,7 @@
 
 [2. Dodajanje novih artiklov v digitalno omaro](https://github.com/JakaZaka/veriga-njokov/wiki/Primeri-uporabe#2-dodajanje-novih-artiklov-v-digitalno-omaro)
 
-[3. Dodajanje novih "outfit-ov" v digitalno omaro]()
+[3. Dodajanje novih "outfit-ov" v digitalno omaro](https://github.com/JakaZaka/veriga-njokov/wiki/Primeri-uporabe#3-dodajanje-novih-outfit-ov-v-digitalno-omaro)
 
 # 1. Registracija in prijava uporabnika
 
