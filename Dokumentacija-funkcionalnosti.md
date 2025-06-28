@@ -275,3 +275,29 @@ val scanner = Scanner(file)
 val parser = Parser(scanner)
 println(parser.parse().toGeoJSON())
 ```
+
+# Sistemska administracija
+
+## Feature: Gostovanje na Azure strežniku
+
+**Namen implementacije:** Zagotoviti razpoložljivost in enostavno dostopnost aplikacije.
+
+**Način implementacije:** Uporaba Microsoft Azure za ustvarjanje in upravljanje virtualnega strežnika, kjer se gostijo backend in baza podatkov.
+
+**Uporaba:** Administrator upravlja strežnik preko SSH, nadzira Docker storitve in podatkovno bazo.
+
+## Feature: Namestitev storitev v okolju Docker
+
+**Namen implementacije:** Poenostaviti namestitev in zaganjanje vseh delov sistema.
+
+**Način implementacije:** Uporaba Dockerfile-ov in Docker Compose za definiranje in orkestracijo storitev frontenda, backenda in baze podatkov.
+
+**Uporaba:** Administrator prenese slike in zažene celoten sistem z eno ukazno vrstico.
+
+## Feature: .env in varnost
+
+**Namen implementacije:** Varno hranjenje občutljivih podatkov in konfiguracij.
+
+**Način implementacije:** Podatki (npr. povezave do baze) so shranjeni v .env datotekah, ki niso del repozitorija.
+
+**Uporaba:** Ob zagonu aplikacija prebere nastavitve iz .env datotek.
