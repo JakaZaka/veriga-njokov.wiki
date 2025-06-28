@@ -4,7 +4,7 @@
 * Node.js (če želite zagnati backend lokalno)
 * Git (kloniranje repozitorija)
 
-# Namestitev in uporaba spletne aplikacije
+# Namestitev spletne aplikacije
 1. Klonirajte repozitorij
 ```
 git clone https://github.com/JakaZaka/veriga-njokov.git
@@ -28,7 +28,7 @@ Dostopate lahko prek naslova
 http://localhost:3000
 ```
 
-# Prijava v sistem
+# Prijava v sistem in uporaba spletne aplikacije
 1. Registracija uporabnika
 
 * Odprite aplikacijo v brskalniku (http://localhost:3000)
