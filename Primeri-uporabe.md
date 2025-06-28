@@ -1,4 +1,4 @@
-[1. Registracija in prijava uporabnika]()
+[1. Registracija in prijava uporabnika](https://github.com/JakaZaka/veriga-njokov/wiki/Primeri-uporabe#1-registracija-in-prijava-uporabnika)
 
 # 1. Registracija in prijava uporabnika
 
