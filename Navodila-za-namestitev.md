@@ -31,7 +31,7 @@ http://localhost:3000
 # Prijava v sistem in uporaba spletne aplikacije
 1. Registracija uporabnika
 
-* Odprite aplikacijo v brskalniku (http://localhost:3000)
+     * Odprite aplikacijo v brskalniku (http://localhost:3000)
 
 * Kliknite "Register"
 
@@ -81,13 +81,13 @@ http://localhost:3000
 
 * Vidi najpogostejše tipe outfitov v celotni aplikaciji
 
-4. Po uspešni prijai aministrator lahko:
+4. Po uspešni prijai administrator lahko:
 
-Briše uporabnike
- 
-Uporabnikom dodeljuje status administratorja
+* Briše uporabnike
+*  
+* Uporabnikom dodeljuje status administratorja
 
-Dodaja nove trgovine in lokacije trgovin
+* Dodaja nove trgovine in lokacije trgovin
 
 # Namestitev in uporaba namizne aplikacije (za administratorje)
 
