@@ -1,4 +1,4 @@
-# Registracija in prijava uporabnika
+# 1. Registracija in prijava uporabnika
 
 ## Registracija
 
@@ -32,7 +32,7 @@ Na tej strani lahko ureja svoje podatke ob kliku na "Edit Profile" gumb. Vidi la
 
 ![Statistics](https://github.com/user-attachments/assets/5f42fedb-13cb-4baf-94fb-b5822d622611)
 
-# Dodajanje novih artiklov v digitalno omaro
+# 2. Dodajanje novih artiklov v digitalno omaro
 
 ## Pregled artiklov v omari
 
@@ -60,7 +60,7 @@ Kosu oblačila lahko damo ime, označimo kategorijo, določimo podkategorijo, ba
 Poleg tega na koncu dodamo še sliko artikla.
 Po kliku gumba "Upload", bo artikel dodan v našo digitalno omaro in viden na strani "Cloting items".
 
-# Dodajanje novih "outfit-ov" v digitalno omaro
+# 3. Dodajanje novih "outfit-ov" v digitalno omaro
 
 ## Pregled "outfit-ov"
 
@@ -99,9 +99,27 @@ Ti se potem kažejo v predogledu spodaj:
 
 Ob kliku na gumb Add Outfit, se bodo vsi sestavni deli shranili kot ena slika na stran "Outfits". Vse v "Outfits" je vidno tudi drugim uporabnikom, ki lahko "outfit-e" tudi označijo z ognjem, če jim je všeč. Ta interakcija bo razložena v nadaljevanju.
 
-# Raziskovanje omar drugih uporabnikov
+# 4. Raziskovanje omar drugih uporabnikov
 
+Omare drugih uporabnikov raziskujemo na zemljevidu. V glavnem meniju kliknemo na izbiro "Map".
+![Main menu](https://github.com/user-attachments/assets/26362cc9-19d8-4ded-bda6-75d25dbe5f1b)
 
+Ko se stran naloži, so na zemljevidu prikazane H&M in ZARA trgovine v mestu Maribor (zelene ikonice). Zgoraj lahko vidimo polmer iskalnega območja, ki ga lahko uporabnik nastavi s drsnikom. Ko nastavi željeni radius in klikne "Search", se bodo na zemljevidu prikazale omare uporabnikov v tej določeni okolici od uporabnikove lokacije (ki jo je nastavil ob registraciji ali v nastavitvah profila).
+
+![Map](https://github.com/user-attachments/assets/efa96252-1c0e-4044-b314-da7affa3e48d)
+
+Omare uporabnikov so prikazane na zemljevidu z rdečimi ikonami omar.
+Omare uporabnikov v okolici 2.5 km od uporabnikove lokacije:
+
+![Closets on map](https://github.com/user-attachments/assets/98e50f02-e525-4429-9176-ca05d69e505b)
+
+Ob kliku na posamezno ikono omare, se odpre okence z uporabnikovimi "outfit-i" in kosi oblačil, ki jih uporabnik ne želi več. "Outfit-e" lahko všečkamo s klikom na gumb "Like".
+
+Nad zemljevidom so filtri za oblačila, ki jih drugi uporabniki ne želijo več in so jih pripravljeni dati. Ob filtriranju, se bodo na zemljevidu prikazali le tisti uporabniki, katerih kosi ustrezajo tem filtrom.
+
+# Izmenjava oblačil
+
+Ena od glavnih funkcionalnosti 
 
 
 
