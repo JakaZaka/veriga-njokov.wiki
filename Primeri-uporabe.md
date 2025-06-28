@@ -30,7 +30,9 @@ Ob uspešni prijavi bomo videli glavno stran:
 
 Na tej strani lahko ureja svoje podatke ob kliku na "Edit Profile" gumb. Vidi lahko tudi statistiko, ter sprejema in zavrača prošnje za prevzem njegovih oblačil.
 
-![Statistics](https://github.com/user-attachments/assets/5f42fedb-13cb-4baf-94fb-b5822d622611)
+![Statistics 1](https://github.com/user-attachments/assets/0fa79249-4f91-45e7-a9d6-3dd070eca5e2)
+
+![Statistics 2](https://github.com/user-attachments/assets/5f42fedb-13cb-4baf-94fb-b5822d622611)
 
 # 2. Dodajanje novih artiklov v digitalno omaro
 
@@ -117,9 +119,25 @@ Ob kliku na posamezno ikono omare, se odpre okence z uporabnikovimi "outfit-i" i
 
 Nad zemljevidom so filtri za oblačila, ki jih drugi uporabniki ne želijo več in so jih pripravljeni dati. Ob filtriranju, se bodo na zemljevidu prikazali le tisti uporabniki, katerih kosi ustrezajo tem filtrom.
 
-# Izmenjava oblačil
+# 5. Izmenjava oblačil
 
-Ena od glavnih funkcionalnosti 
+Ena od glavnih funkcionalnosti naše spletne aplikacije je podajanje oblačil med uporabniki. Uporabnik lahko označi, da kosa oblačila ne želi več, torej da ga želi dati kateremu od drugih uporabnikov v glavni menijski izbiri "Clothing Items" (opisano v točki 2).
+
+Kako pa uporabnik označi, da želi kos oblačila iz omare drugega uporabnika? To stori v menijski izbiri "Explore":
+![Main menu](https://github.com/user-attachments/assets/26362cc9-19d8-4ded-bda6-75d25dbe5f1b)
+
+Uporabnik lahko zgoraj filtrira po kosih oblačil. Za tiste, ki si jih želi, lahko v desnem zgornjem kotu klikne gumb "Want To Get". Ko je gumb označen, bo obarvan zeleno.
+
+![Explore](https://github.com/user-attachments/assets/da9c9187-49f6-4473-8b00-a5061b2d2267)
+
+Uporabnik, ki je trenutni lastnik tega kosa bo v svoj profil dobil prošnjo za prevzem oblačila.
+
+![Request](https://github.com/user-attachments/assets/3c6dee8a-581f-4ffa-b2f5-c34f757ccfbc)
+
+Ko bo le-ta sprejel prošnjo za prevzem, bo uporabnik, ki je zaprosil za kos oblačila dobil obvestilo o uspešnem prenosu in kos bo avtomatično prenesen v njegovo digitalno omaro.
+
+
+ 
 
 
 
