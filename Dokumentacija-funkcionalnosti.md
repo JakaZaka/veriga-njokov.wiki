@@ -1,6 +1,6 @@
-### Principi programskih jezikov
+# Principi programskih jezikov
 
-1. **Feature: Dodajanje novega outfita**
+## 1. Feature: Dodajanje novega outfita
 
 **Namen implementacije:** Omogočiti administratorju hitro dodajanje novih outfitov v bazo.
 
@@ -8,7 +8,7 @@
 
 **Uporaba:** Administrator izpolni obrazec in shrani outfit, ki se takoj prikaže v seznamu.
 
-2. **Feature: Prikaz in filtriranje oblačil**
+## 2. Feature: Prikaz in filtriranje oblačil
 
 **Namen implementacije:** Omogočiti pregled vseh oblačil in filtriranje po kategoriji, barvi, velikosti, sezoni.
 
@@ -16,7 +16,7 @@
 
 **Uporaba:** Administrator nastavi filtre in pregleda seznam oblačil.
 
-3. **Feature: Generiranje testnih podatkov (faker)**
+## 3. Feature: Generiranje testnih podatkov (faker)
 
 **Namen implementacije:** Hitro testiranje in inicializacija baze.
 
@@ -24,7 +24,7 @@
 
 **Uporaba:** Administrator nastavi parametre in generira nova oblačila.
 
-4. **Feature: Upravljanje uporabnikov**
+## 4. Feature: Upravljanje uporabnikov
 
 **Namen implementacije:** Pregled, dodajanje in brisanje uporabnikov.
 
@@ -32,7 +32,7 @@
 
 **Uporaba:** Administrator doda ali izbriše uporabnika.
 
-5. **Feature: Brisanje in urejanje entitet**
+## 5. Feature: Brisanje in urejanje entitet
 
 **Namen implementacije:** Urejanje in brisanje oblačil, outfitov, uporabnikov.
 
@@ -40,7 +40,7 @@
 
 **Uporaba:** Administrator ureja ali briše entitete.
 
-6. **Feature: Upravljanje slik oblačil**
+## 6. Feature: Upravljanje slik oblačil
 
 **Namen implementacije:** Prikaz in shranjevanje slik oblačil.
 
@@ -48,11 +48,10 @@
 
 **Uporaba:** Administrator vidi slike oblačil.
 
-7. **Feature: Scraper – Uvoz podatkov**
+## 7. Feature: Scraper – Uvoz podatkov
 
 **Namen implementacije:** Samodejni uvoz podatkov s spletnih trgovin.
 
 **Način implementacije:** Scraperji v scraperUtil mapi, uporabnik sproži scraping in shrani rezultate v bazo.
 
 **Uporaba:** Administrator zažene scraping in shrani podatke.
-
