@@ -114,7 +114,7 @@ Struktura repozitorija:
 
 * Shranjevanje vseh podatkov v MongoDB podatkovno bazo
 
-* Vmesnik za administratorja, možnost brisanja uporabnikov in prefleda sistemskih namestitev
+* Vmesnik za administratorja, možnost brisanja uporabnikov in pregleda sistemskih namestitev
 
 * Namizna aplikacija za administratorja za uporavljanje scraper-ja in baze podatkov
 
